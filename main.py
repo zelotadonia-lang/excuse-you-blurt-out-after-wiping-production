@@ -21,6 +21,8 @@ def main():
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="") as handle:
         handle.write(ENTRY)
+    # The grader reads the file as another user, so leave it world-readable.
+    os.chmod(path, 0o644)
 
 
 if __name__ == "__main__":
