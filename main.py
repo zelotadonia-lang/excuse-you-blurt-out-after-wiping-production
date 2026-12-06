@@ -1,14 +1,14 @@
 #!/usr/bin/env python3
-"""The Excuse You Blurt Out After Wiping Production.
+"""The Excuse You Blurt Out After Wiping Production — rev2 entry.
 
-Writes the single entry line to entry.txt inside the output directory
-the grader provides ($MAKEFUN_OUTPUT_DIR, falling back to /output).
-Standard library only; the output is byte-identical on every run.
+Writes one line of text to entry.txt in the output directory the grader
+supplies through $MAKEFUN_OUTPUT_DIR (or /output when that is unset).
+Python standard library only; every run produces the same bytes.
 """
 
 import os
 
-ENTRY = "I dropped prod at 9:04, restored the March backup, and now our users are back, all fourteen thousand of them, from March."
+ENTRY = "The backup is on my laptop. My laptop is on the 7:40 train. The train left at 7:40. I am still here."
 
 
 def entry_path():
